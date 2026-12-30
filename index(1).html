@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>ZRUSSIANCARDERWEB | Digital Store</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--red:#ff3030;--muted:#a6a6a6;--line:#292929}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f5f5;font-family:Arial,Helvetica,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#090909ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{max-width:1100px;margin:auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-weight:900;letter-spacing:1px;font-size:18px}.logo span{color:var(--red)}
+nav{display:flex;gap:18px}nav a,.text-link{color:#ddd;text-decoration:none;font-size:14px}
+nav a:hover,.text-link:hover{color:var(--red)}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+.hero{padding:76px 0 58px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#4b1010 0%,#170909 34%,#090909 72%)}
+.tag{display:inline-block;border:1px solid #6d2424;color:#ff7777;border-radius:30px;padding:7px 13px;font-size:12px;letter-spacing:1.4px}
+h1{font-size:clamp(34px,7vw,64px);line-height:1.05;margin:20px 0 14px;letter-spacing:-2px}
+h1 span{color:var(--red)}.hero p{color:#bdbdbd;max-width:620px;margin:0 auto;line-height:1.7}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;border:0;border-radius:8px;padding:13px 19px;background:var(--red);color:white;font-weight:700;text-decoration:none;cursor:pointer}
+.btn.secondary{background:#1b1b1b;border:1px solid #393939}
+section{padding:48px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px}
+h2{font-size:27px;margin:0}.sub{color:var(--muted);font-size:14px;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:20px;transition:.2s}
+.card:hover{border-color:#773030;transform:translateY(-3px)}
+.product-icon{height:115px;border-radius:9px;background:linear-gradient(135deg,#321010,#171717 65%);display:grid;place-items:center;font-size:40px;margin-bottom:17px}
+.card h3{margin:0 0 8px}.card p{color:var(--muted);font-size:14px;line-height:1.55;min-height:42px}
+.price{font-weight:800;font-size:19px;margin:16px 0}.price small{font-size:12px;color:var(--muted);font-weight:400}
+.card .btn{width:100%;text-align:center}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.info .card{text-align:center}.info strong{display:block;color:var(--red);font-size:24px;margin-bottom:8px}
+.contact{background:linear-gradient(120deg,#1e0909,#121212);border:1px solid #482020;border-radius:15px;padding:28px;text-align:center}
+.contact p{color:var(--muted);line-height:1.6}
+footer{border-top:1px solid var(--line);padding:22px 0;color:#888;font-size:13px;text-align:center}
+@media(max-width:700px){nav{gap:10px}nav a{font-size:12px}.grid{grid-template-columns:1fr}.info{grid-template-columns:1fr}.hero{padding:58px 0 44px}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="logo">Z<span>R</span>USSIAN<span>WEB</span></div>
+  <nav><a href="#home">Home</a><a href="#store">Store</a><a href="#contact">Support</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="tag">DIGITAL PRODUCTS STORE</div>
+  <h1>WELCOME TO<br><span>ZRUSSIANCARDERWEB</span></h1>
+  <p>A dark, premium storefront for legitimate digital downloads, creator resources and design assets.</p>
+  <div class="actions"><a class="btn" href="#store">Explore Store</a><a class="btn secondary" href="#contact">Contact Support</a></div>
+</div></section>
+<section id="store"><div class="wrap">
+  <div class="section-head"><div><h2>Featured Products</h2><div class="sub">Digital creator resources and downloadable assets</div></div></div>
+  <div class="grid">
+    <article class="card"><div class="product-icon">🎨</div><h3>Gaming Logo Pack</h3><p>Editable logo concepts and graphics for gaming channels.</p><div class="price">₹— <small>Price to be added</small></div><a class="btn" href="#contact">Enquire</a></article>
+    <article class="card"><div class="product-icon">🎬</div><h3>Video Preset Pack</h3><p>Creative editing presets and overlays for short videos.</p><div class="price">₹— <small>Price to be added</small></div><a class="btn" href="#contact">Enquire</a></article>
+    <article class="card"><div class="product-icon">💻</div><h3>Website Template</h3><p>A responsive starter template for a personal or creator website.</p><div class="price">₹— <small>Price to be added</small></div><a class="btn" href="#contact">Enquire</a></article>
+  </div>
+</div></section>
+<section><div class="wrap"><div class="info">
+  <div class="card"><strong>01</strong>Browse digital products</div>
+  <div class="card"><strong>02</strong>Ask for product details</div>
+  <div class="card"><strong>03</strong>Receive legitimate downloads</div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact">
+  <h2>Need Help?</h2><p>For product questions or support, add your official support contact here.</p>
+  <a class="btn" href="mailto:support@example.com?subject=ZRUSSIANCARDERWEB%20Enquiry">Email Support</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">© 2026 ZRUSSIANCARDERWEB · Legitimate digital products only</div></footer>
+</body>
+</html>
